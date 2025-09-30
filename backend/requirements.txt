@@ -1,0 +1,5 @@
+pip install fastapi uvicorn motor pymongo python-dotenv passlib[bcrypt] python-jose[cryptography] pydantic[email] python-multipart
+# for testing:
+pip install pytest httpx pytest-asyncio
+# optional dev tools:
+pip install black isort flake8
